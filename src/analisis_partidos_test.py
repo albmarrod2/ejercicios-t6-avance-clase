@@ -1,4 +1,5 @@
-from analisis_partidos import *
+#from analisis_partidos import *
+from estudioexamen import *
 
 print("Leyendo datos de partidos de 'data/partidos.csv'...")
 PARTIDOS = lee_partidos('data/partidos.csv')
@@ -229,7 +230,7 @@ def test_aplica_a_partidos_de_seleccion():
     print()
 
 test_obten_torneos()
-#test_busca_partido_con_mas_goles()
+test_busca_partido_con_mas_goles()
 #test_busca_ultimos_partidos_de_seleccion()
 #test_calcula_goles_marcados()
 #test_calcula_goles_marcados_2()
